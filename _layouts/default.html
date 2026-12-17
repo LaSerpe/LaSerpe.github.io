@@ -1,23 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
-
-
 {% include head.html %}
-
-<body style="background-color: #f1f1f1;">
-
-    {% include topnav.html %}
-
-    <div class="page-content">
-        <div class="wrapper">
-            {{ content }}
-        </div>
-    </div>
-
-    {% include footer.html %}
-    {% include js_files.html %}
+<body class="page-{{ page.sectionid }}">
+  <a class="skip" href="#main">Skip to content</a>
+  {% include nav.html %}
+  <main id="main">
+    {{ content }}
+  </main>
+  {% include footer.html %}
+  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
 </body>
-
-
-
 </html>

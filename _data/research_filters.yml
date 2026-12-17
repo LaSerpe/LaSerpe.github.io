@@ -1,0 +1,9 @@
+# Filter chips on the research page: tag (as used in research.yml) and label.
+- { tag: modeling, label: "Modeling" }
+- { tag: ice, label: "In-flight icing" }
+- { tag: nicfd, label: "NICFD" }
+- { tag: orc, label: "ORC" }
+- { tag: uquoo, label: "UQ & OOU" }
+- { tag: software, label: "Software Dev" }
+- { tag: hypersonics, label: "Hypersonics" }
+- { tag: rotorcraft, label: "Rotorcraft" }

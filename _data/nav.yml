@@ -1,0 +1,4 @@
+- { id: home, label: "Home", url: "/" }
+- { id: research, label: "Research", url: "/html/research.html" }
+- { id: about, label: "About", url: "/html/about.html" }
+- { id: contacts, label: "Contacts", url: "/html/contact.html" }
