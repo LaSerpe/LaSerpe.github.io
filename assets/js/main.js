@@ -97,6 +97,20 @@
     });
   });
 
+  /* 2b. Nav background after scrolling (used on the home page) ---------- */
+  var nav = document.querySelector('.nav');
+  function onScroll() { if (nav) nav.classList.toggle('scrolled', window.scrollY > 40); }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* 5b. Click-to-load map ------------------------------------------------ */
+  var mapBtn = document.getElementById('map-load');
+  if (mapBtn) mapBtn.addEventListener('click', function () {
+    var box = document.getElementById('map-box'), f = document.createElement('iframe');
+    f.className = 'map'; f.src = box.dataset.src; f.loading = 'lazy'; f.allowFullscreen = true;
+    f.title = 'Map: Department of Aerospace Science and Technology, Politecnico di Milano';
+    box.innerHTML = ''; box.appendChild(f);
+  });
+
   /* 6. Research filter + modal ------------------------------------------- */
   var chips = document.querySelectorAll('.chip'), tiles = document.querySelectorAll('.tile');
   chips.forEach(function (c) {

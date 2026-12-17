@@ -38,7 +38,12 @@ sectionid: contacts
     </form>
   </div>
   <div class="reveal">
-    <iframe class="map" title="Map: Department of Aerospace Science and Technology, Politecnico di Milano" loading="lazy" allowfullscreen
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4201.878698124118!2d9.152059515558642!3d45.50101027910137!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c0fe870543cd%3A0x7de318c7d6a091f3!2sPolitecnico%20di%20Milano%20-%20Department%20of%20Aerospace%20Science%20and%20Technology!5e1!3m2!1sen!2sit!4v1610405116493!5m2!1sen!2sit"></iframe>
+    <!-- Map loads only on click, so Google is not contacted when the page is opened. -->
+    <div class="map-box" id="map-box" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4201.878698124118!2d9.152059515558642!3d45.50101027910137!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c0fe870543cd%3A0x7de318c7d6a091f3!2sPolitecnico%20di%20Milano%20-%20Department%20of%20Aerospace%20Science%20and%20Technology!5e1!3m2!1sen!2sit!4v1610405116493!5m2!1sen!2sit">
+      <div>
+        <p>The map is served by Google Maps. It loads only if you click the button, and Google may then set cookies.</p>
+        <button class="btn btn-line" type="button" id="map-load">Load map</button>
+      </div>
+    </div>
   </div>
 </div>
