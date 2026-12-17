@@ -1,0 +1,211 @@
+# CV data, verbatim from the original home page.
+education:
+  - heading: "2019 <b>Ph.D. in Aerospace Engineering</b>"
+    detail: "Thesis: <a href=\"http://hdl.handle.net/10589/144666\"> <em>Non-Ideal Compressible Fluid-Dynamics: Developing a Combined Perspective on Modeling, Numerics and Experiments.</em></a> <br> Department of Aerospace Science and Technology, Politecnico di Milano, Italy<br> Advisor: Prof. Alberto Matteo Attilio Guardone"
+  - heading: "2013 <b>MSc in Aeronautical Engineering</b>"
+    detail: "Thesis: <a href=\"http://hdl.handle.net/10589/81403\"> <em>PoliMIce: un ambiente di simulazione per la previsione dell’accrescimento di ghiaccio su velivoli.</em></a> <br> Department of Aerospace Science and Technology, Politecnico di Milano, Italy"
+  - heading: "2010 <b>BSc in Aerospace Engineering</b>"
+    detail: "Department of Aerospace Science and Technology, Politecnico di Milano, Italy<br>"
+  - heading: "2007 <b>High school diploma</b>"
+    detail: "Liceo Scientifico Amedeo di Savoia duca di Aosta, Pistoia, Italy<br>"
+positions:
+  - heading: "2026 - <b>Associate Professor of Fluid Mechanics</b>"
+    detail: "Department of Aerospace Science and Technology, Politecnico di Milano, Italy<br>"
+  - heading: "2021 - <b>Assistant Professor of Fluid Mechanics</b>"
+    detail: "Department of Aerospace Science and Technology, Politecnico di Milano, Italy<br>"
+  - heading: "2021 - 2021 <b><a href=\"https://www.monnalisa-project.eu\">CS2 H2020 MONNALISA Project</a>, Post-Doctoral fellow</b>"
+    detail: "Department of Aerospace Science and Technology, Politecnico di Milano, Italy<br>"
+  - heading: "2017 - 2020 <b><a href=\"http://utopiae.eu\">UTOPIAE MSCA-ITN</a> Early Stage Researcher</b>"
+    detail: "INRIA/Centre de Mathématiquées Appliqueé, École Polytechnique, IPP, France<br>"
+  - heading: "2014 - 2017 <b>Research fellow</b>"
+    detail: "CREALab/Department of Aerospace Science and Technology, Politecnico di Milano, Italy<br>"
+fellowships:
+  - heading: "2022- <b>Marie Sklodowska-Curie Post-doctoral fellowship</b>"
+    detail: "Fellowship within the <a href=\"https://unbiased-project.eu/\">UN-BIASED</a> HORIZON-MSCA-PF-01 “UNcertainty quantification and modelling Bias Inhibition by means of an Agnostic Synergistic Exploitation of multi-fidelity Data”, <br> Department of Aerospace Science and Technology, Politecnico di Milano, Italy"
+  - heading: "2021 - 2021 <b>Post-doctoral fellow</b>"
+    detail: "Temporary Research Fellowship for Research Activities UOR DAER “Development of simplified models for the aerodynamics of wings at high angle of attack”<br> <a href=\"https://aero.polimi.it\">DAER</a>, Department of Aerospace Science and Technology, Politecnico di Milano, Italy"
+  - heading: "2017 - 2020 <b>Marie Sklodowska-Curie Early Stage Researcher</b>"
+    detail: "Fellowship within the <a href=\"http://utopiae.eu\">UTOPIAE</a> H2020-MSCA-ITN-2016, \"Inference and Design of Experiments in Large Scale Flow Problems\" (ESR3)<br> INRIA/Centre de Mathématiquées Appliqueé, École Polytechnique, IPP, France<br>"
+  - heading: "2015 - 2017 <b>Research fellow</b>"
+    detail: "Temporary Research Fellowship for Research Activities UOR DAER “Metodi numerici per la simulazione di correnti di fluidi comprimibili non-ideali”<br> <a href=\"https://crealab.polimi.it\">CREALab</a>, Department of Aerospace Science and Technology, Politecnico di Milano, Italy"
+  - heading: "2014 - 2015 <b>Research fellow</b>"
+    detail: "Temporary Research Fellowship for Research Activities UOR DAER “Simulazione numerica di correnti di gas densi con codici fluidodinamici per griglie chimera”<br> <a href=\"https://crealab.polimi.it\">CREALab</a>, Department of Aerospace Science and Technology, Politecnico di Milano, Italy"
+phd:
+  - "2024 - Supervisor <a href=\"https://www.aero.polimi.it/it/personale/alberto.perlini\">A. Perlini</a> “Hypersonic vehicle enhancement via robust multi-fidelity optimization ”, <br> Department of Aerospace Science and Technology, Politecnico di Milano, Italy"
+  - "2023 - Co-supervisor <a href=\"https://traces-project.eu/research-projects/dr9/\">O. Kahol</a> ESR9 TRACES JD-DN “Robust assessment of the model error for ice accretion models through Bayesian-based methods and experimental data”, <br> Joint Doctorate: Department of Aerospace Science and Technology, Politecnico di Milano, Italy and INRIA/Centre de Mathématiquées Appliqueé, École Polytechnique, France"
+msc:
+  - year: 2026
+    role: "Supervisor"
+    student: "A. Barbiera"
+    title: "Physical Modelling and Data Assimilation for Surface Pressure Prediction in Atmospheric Reentry"
+    url: ""
+  - year: 2026
+    role: "Supervisor"
+    student: "A.L.W.A. Moursy"
+    title: "Aerodynamic Performance Assessment of a Reusable Upper-stage Rocket During Hypersonic Reentry"
+    url: ""
+  - year: 2026
+    role: "Supervisor"
+    student: "K.S. Tanjore"
+    title: "Parametric Study of Double-Wedge Geometry in Hypersonic Flow"
+    url: ""
+  - year: 2026
+    role: "Supervisor"
+    student: "A. Sacco"
+    title: "Numerical characterisation of a Ludwieg tube operating range and uncertainty propagation study through a System of Gaussian Processes"
+    url: "https://hdl.handle.net/10589/260910"
+  - year: 2026
+    role: "Supervisor"
+    student: "V. Iozzoli"
+    title: "Development of a Novel Compressible Algebraic Wall Model and Wall-Modelled LES of Transonic Flows in Hammerhead Rocket Configurations"
+    url: ""
+  - year: 2025
+    role: "Supervisor"
+    student: "D. Biasone"
+    title: "Moment methods for rarefied gas flows: evaluation of closure models and development of an improved second-order reconstruction"
+    url: "https://hdl.handle.net/10589/247612"
+  - year: 2025
+    role: "Supervisor"
+    student: "M.G. Bertolini"
+    title: "A Multi-Fidelity Bayesian Optimization Framework For Hypersonic Vehicle Design"
+    url: "https://hdl.handle.net/10589/243600"
+  - year: 2025
+    role: "Supervisor"
+    student: "G.G. Colombo"
+    title: "Numerical investigation of alternative cooling techniques for hypersonic flows"
+    url: "https://hdl.handle.net/10589/240707"
+  - year: 2025
+    role: "Supervisor"
+    student: "P. Lo Iacono"
+    title: "Assessment of Deep-Learning Augmented Models of Transport Properties in Rarefied Flows"
+    url: "https://hdl.handle.net/10589/240614"
+  - year: 2025
+    role: "Supervisor"
+    student: "L. Granili"
+    title: "Uncertainty Quantification in Thermal Analysis of Ablative Materials for Atmospheric Entry: Exploring New Approaches"
+    url: "https://hdl.handle.net/10589/240155"
+  - year: 2025
+    role: "Supervisor"
+    student: "G. Ruggeri"
+    title: "A Comparative Multi-fidelity Aerodynamic Analysis of Open and Shrouded Rotors"
+    url: "https://hdl.handle.net/10589/236013"
+  - year: 2025
+    role: "Supervisor"
+    student: "F. Vegetti"
+    title: "URANS Credibility Assessment for Dynamic Stall Prediction"
+    url: "https://hdl.handle.net/10589/233915"
+  - year: 2024
+    role: "Supervisor"
+    student: "F. Cutolo"
+    title: "Towards Calibration of Kinetic Models for Nonequilibrium Flows Using the PlasmatronX Facility"
+    url: "https://hdl.handle.net/10589/230557"
+  - year: 2024
+    role: "Supervisor"
+    student: "D. Di Marzio"
+    title: "Assessment of RANS Turbulence Closures for a High Supersonic Flow Over a Compression Ramp"
+    url: "https://hdl.handle.net/10589/231299"
+  - year: 2024
+    role: "Supervisor"
+    student: "N. Sarman"
+    title: "Multi Level Monte Carlo Uncertainty Analysis of Nonequilibrium Shock Interaction in 11-species Air Flows"
+    url: "https://hdl.handle.net/10589/227400"
+  - year: 2024
+    role: "Supervisor"
+    student: "N. Trippella"
+    title: "Development of a radio communication blackout model for re-entering vehicles: application to the ESA reusable spaceplanes"
+    url: "https://hdl.handle.net/10589/222697"
+  - year: 2024
+    role: "Supervisor"
+    student: "A. Aponte"
+    title: "Multidisciplinary Optimization of Spacecraft Heat Shield for Atmospheric Entry: Coupling Nonequilibrium Fluid Dynamics and Material Response"
+    url: "https://hdl.handle.net/10589/222815"
+  - year: 2024
+    role: "Supervisor"
+    student: "M. Migliavacca"
+    title: "A preliminary study of Neural Operator-based surrogates for heat transfer assessment in hypersonic conditions"
+    url: "https://hdl.handle.net/10589/218642"
+  - year: 2024
+    role: "Supervisor"
+    student: "M. Salvatori"
+    title: "Accelerazione GPU del solutore fluidodinamico computazionale SU2-NICFD: analisi preliminare di possibili strategie di implementazione"
+    url: "https://hdl.handle.net/10589/218320"
+  - year: 2023
+    role: "Supervisor"
+    student: "A. Perlini"
+    title: "A Hybrid Bayesian-Adjoint Framework for Aerodynamic Shape Optimization"
+    url: "https://hdl.handle.net/10589/214209"
+  - year: 2023
+    role: "Supervisor"
+    student: "C. Capecchi"
+    title: "Adjoint-based sensitivity analysis for chemical non-equilibrium kinetics: application to O2 + O system"
+    url: "https://hdl.handle.net/10589/215309"
+  - year: 2023
+    role: "Supervisor"
+    student: "G. Girardello"
+    title: "Adjoint-based optimization of an air intake with RANS turbulence closure credibility constraint"
+    url: ""
+  - year: 2023
+    role: "Supervisor"
+    student: "A. Meo"
+    title: "A Bayesian framework for the shape optimization of atmospheric reentry vehicles"
+    url: "https://hdl.handle.net/10589/209157"
+  - year: 2023
+    role: "Supervisor"
+    student: "E. Monti"
+    title: "Enhanced physics-based Deep Learning Closure for improving rarefied non-equilibrium flows predictions"
+    url: "https://arc.aiaa.org/doi/10.2514/6.2024-0654"
+  - year: 2023
+    role: "Co-supervisor"
+    student: "D. Mazzucchetti"
+    title: "Analysis on the conservation of SU2 sliding mesh algorithms dealing with non-rectilinear interfaces."
+    url: "https://hdl.handle.net/10589/215267"
+  - year: 2022
+    role: "Supervisor"
+    student: "T. Davoli"
+    title: "Improving the accuracy of a low-fidelity aerodynamic model via Bayesian calibration"
+    url: ""
+  - year: 2022
+    role: "Co-supervisor"
+    student: "F. Gajo"
+    title: "Low-order models for the fast aerodynamic analysis of unconventional aircraft tail configuration: assessment and improvement"
+    url: "http://hdl.handle.net/10589/190446"
+  - year: 2022
+    role: "Co-supervisor"
+    student: "G. Rossi"
+    title: "Numerical investigation of hypersonic flows in thermochemical nonequilibrium with uncertainty quantification"
+    url: "http://hdl.handle.net/10589/187445"
+  - year: 2021
+    role: "Co-supervisor"
+    student: "V. Aisya"
+    title: "A Bayesian approach for uncertainty characterization in in-flight snow accumulation problems"
+    url: "http://hdl.handle.net/10589/181537"
+  - year: 2021
+    role: "Co-supervisor"
+    student: "A. Raimondi"
+    title: "A new Statistical Snow Cloud Model for Aeronautical Applications"
+    url: "http://hdl.handle.net/10589/174883"
+  - year: 2017
+    role: "Co-supervisor"
+    student: "D. Sangaletti"
+    title: "Un Modello Semplificato per l’Accrescimento di Ghiaccio su Profili Alari Oscillanti"
+    url: "http://hdl.handle.net/10589/135179"
+  - year: 2016
+    role: "Co-supervisor"
+    student: "P. Molesini"
+    title: "Dynamics of Line-Cavity Systems for Ideal and Non-Ideal Compressible-Fluid Flows"
+    url: "http://hdl.handle.net/10589/128021"
+  - year: 2015
+    role: "Co-supervisor"
+    student: "L. Virtuani"
+    title: "Generazione di Immagini Schlieren da Simulazioni Fluidodinamiche su Architettura GPU"
+    url: "http://hdl.handle.net/10589/116703"
+  - year: 2015
+    role: "Co-supervisor"
+    student: "G. Parma"
+    title: "A Model for In-Flight Ice Accretion Based on the Exact Solution of the Unsteady Stefan Problem"
+    url: "http://hdl.handle.net/10589/109121"
+  - year: 2013
+    role: "Co-supervisor"
+    student: "M.Zocca"
+    title: "Effetti di Galleria nelle Misure di formazione di Ghiaccio su Velivoli"
+    url: "http://hdl.handle.net/10589/91127"

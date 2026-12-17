@@ -1,243 +1,81 @@
 ---
 layout: default
+sectionid: home
 ---
 
-
-
-<div class="container">
-
-    <!-- Begin Special Banner for temporary announcements. End the comment here to enable... --->
-    
-    <hr>
-    <div class="row">
-      <div class="col-lg-12">
-        
-        <h1 class="text-center">Stay tuned for upcoming updates!</h1>
-
-        <br>
-
-      </div>
+<section class="hero">
+  <canvas id="flow" aria-hidden="true"></canvas>
+  <div class="wrap hero-inner">
+    <span class="eyebrow" style="color:#7dd3fc">Aerospace · Fluid mechanics · Uncertainty</span>
+    <h1><span class="grad-text">{{ site.data.site.name }}</span></h1>
+    <p class="role">{{ site.data.site.role }}</p>
+    <div class="cta">
+      <a class="btn btn-hot" href="{{ site.data.site.cv | relative_url }}" download>Download CV</a>
+      <a class="btn btn-ghost" href="{{ '/html/research.html' | relative_url }}">See research</a>
     </div>
-    <hr>
+  </div>
+  <span class="scroll-hint">Scroll</span>
+</section>
 
-    <!-- End Special Banner -->
-    
-    <div class="row";>
-    	<h2 class="header-light regular-pad"> <b>Research interests and commitment</b></h2>
-        <div class="col-md-18"; style="height:300px;width:auto;overflow:auto;";> 
-			<p class="breakAfter"; style="text-align:justify;">
-				The growing concern about the issue of environmental pollution and global warming calls for unprecedented research efforts fostering a transition towards a greener society.
-				I am committed to expand our scientific knowledge and advance state-of-the-art engineering applications, to accelerate an ecological transition that can no longer be postponed. 
-				In my career, I have been actively contributing to wide variety of topics related both to fundamental science and to industrial applications. Broadly speaking, I am devoted to scientific modeling, numerics, uncertainty quantification, Bayesian inference and robust optimization, with a genuine pull towards machine learning and statistical data analysis.
-			</p>
+{% if site.data.site.announcement != "" %}
+<div class="banner">{{ site.data.site.announcement }}</div>
+{% endif %}
 
-			<p class="breakAfter"; style="text-align:justify;">
-
-				One of my major interests is Non-Ideal Compressible Fluid Dynamics (NICFD), a very interesting research field still presenting many unaswered questions. Beside the theoretical challenges, NICFD finds its noblest application to the realm of sustainable energies, being of the utmost importance for improving the design, ultimately the efficiency, of green power production systems.<br>
-				I have a keen interest in investigating theoretical, experimental and numerical aspects concerning non-ideal gasdynamics, with a special focus on designing Organic Rankine Cycle (ORC) systems.
-				Together with many collegues and friends, I am working on modeling non-ideal gasdynamics effects, on developing numerical tools and softwares specifically devised to NICFD, on the statistical analysis of experimental observation, including thermodynamic model calibration and parameter inference, and on developing novel techniques for designing turbomachines robust to epistemic and aleatoric uncertinty.
-			</p>
-				
-
-
-			<p class="breakAfter"; style="text-align:justify;">
-				A second (but not secondary) interests of mine is in-flight icing. <br>
-				In-flight ice accretion is a quite recurring detrimental phenomenon leading to a modification of the airflow around wings, sensors and engines, to an increase of the overall weight and sometimes to the locking of control surfaces. Ultimately, it can result into a significant performance degradation, posing a serious threat to passengers safety.
-				My efforts are pledged to developing novel and more accurate ice accretion models. In addition, I am interested in numerical aspects related to the simulation of in-flight ice accretion.
-				I have been the leading developer (from 2012 to 2017) of the PoliMIce ice accretion code. The PoliMIce suite is now employed in several European research projects e.g., <a href="http://utopiae.eu">UTOPIAE</a> (Uncertainty Treatment and OPtimisation in Aerospace Engineering, H2020 MSCA- ITN, ESR10: Uncertainty Characterisation in Multi-fidelity Anti-ice system and Design. Website: http://utopiae.eu), <a href="https://www.nitros-ejd.org">NITROS</a> MSCA-ITN (Network for innovative training on rotorcraft safety, H2020 MSCA European Joint Doctorate, ESR1: Simulation and prevention of ice formation and shedding on rotorcraft) and H2020 <a href="https://www.ice-genesis.eu">ICE-GENESIS</a> project (WP9, WP10, WP11) coordinated by Airbus.
-			</p>
-
-
-
-			<p class="breakAfter"; style="text-align:justify;">
-				Moreover, I have a keen interest in spacecraft atmospheric entry. In particular, I have been working on the quantification of the uncertainty affecting experiments devoted to investigating the behavior of ablative materials usually employed to build the heat shields that protects the spacecraft during the atmospheric entry.<br>
-			</p>
-
-        </div>
-        <br>
-        <p><a class="btn btn-danger btn-lg" href="/html/research.html">See research!</a></p>
+<!-- Research interests and commitment (text lives in _data/interests.yml) -->
+<section class="section" id="interests">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Research interests and commitment</span>
+      <p class="lead">{{ site.data.interests[0] }}</p>
     </div>
-
-    <div class="row";>
-        <div class="col-md-18">
-            <h2 class="header-light regular-pad"><b>Short scientific CV</b></h2>
-            
-            <h2 style="text-align:justify; font-size:20px">Education</h2>
-            <blockquote style="text-align:justify; font-size:14px">
-
-			    <dl>
-			      <dt>2019 <b>Ph.D. in Aerospace Engineering</b></dt>
-			      <dd>Thesis: <a href="http://hdl.handle.net/10589/144666"> <em>Non-Ideal Compressible Fluid-Dynamics: Developing a Combined Perspective on Modeling, Numerics and Experiments.</em></a> <br>
-			        Department of Aerospace Science and Technology, Politecnico di Milano, Italy<br>
-			        Advisor: Prof. Alberto Matteo Attilio Guardone
-			        <hr>
-			      </dd>
-
-			      <dt>2013 <b>MSc in Aeronautical Engineering</b></dt>
-			      <dd>Thesis: <a href="http://hdl.handle.net/10589/81403"> <em>PoliMIce: un ambiente di simulazione per la previsione dell’accrescimento di ghiaccio su velivoli.</em></a> <br>
-			        Department of Aerospace Science and Technology, Politecnico di Milano, Italy
-			        <hr>
-			      </dd>
-
-			      <dt>2010 <b>BSc in Aerospace Engineering</b></dt>
-			      <dd>Department of Aerospace Science and Technology, Politecnico di Milano, Italy<br>
-			      <hr>
-			      </dd>
-			      
-			      <dt>2007 <b>High school diploma</b></dt>
-			      <dd> Liceo Scientifico Amedeo di Savoia duca di Aosta, Pistoia, Italy<br>
-			      </dd>     
-			      
-			    </dl>
-			</blockquote>
-
-            <h2 style="text-align:justify; font-size:20px">Current and previous positions</h2>
-            <blockquote style="text-align:justify; font-size:14px">
-
-			    <dl>
-			      <dt>2026 - <b>Associate Professor of Fluid Mechanics</b></dt>
-			      <dd>Department of Aerospace Science and Technology, Politecnico di Milano, Italy<br>
-			      <hr>
-			      </dd>
-
-			      <dt>2021 - <b>Assistant Professor of Fluid Mechanics</b></dt>
-			      <dd>Department of Aerospace Science and Technology, Politecnico di Milano, Italy<br>
-			      <hr>
-			      </dd>
-
-			      <dt>2021 - 2021 <b><a href="https://www.monnalisa-project.eu">CS2 H2020 MONNALISA Project</a>, Post-Doctoral fellow</b></dt>
-			      <dd>Department of Aerospace Science and Technology, Politecnico di Milano, Italy<br>
-			      <hr>
-			      </dd>
-
-			      <dt>2017 - 2020 <b><a href="http://utopiae.eu">UTOPIAE MSCA-ITN</a> Early Stage Researcher</b></dt>
-			      <dd>INRIA/Centre de Mathématiquées Appliqueé, École Polytechnique, IPP, France<br>
-			      <hr>
-			      </dd>
-
-			      <dt>2014 - 2017 <b>Research fellow</b></dt>
-			      <dd>CREALab/Department of Aerospace Science and Technology, Politecnico di Milano, Italy<br>
-			      <hr>
-			      </dd>
-			      
-			    </dl>
-			</blockquote>
-
-            <h2 style="text-align:justify; font-size:20px">Awarded fellowships</h2>
-			<blockquote style="text-align:justify; font-size:14px">
-
-			    <dl>
-			      <dt>2022- <b>Marie Sklodowska-Curie Post-doctoral fellowship</b></dt>
-			      <dd>Fellowship within the <a href="https://unbiased-project.eu/">UN-BIASED</a> HORIZON-MSCA-PF-01 “UNcertainty quantification and modelling Bias Inhibition by means of an Agnostic Synergistic Exploitation of multi-fidelity Data”, <br>
-			      Department of Aerospace Science and Technology, Politecnico di Milano, Italy
-			        <hr>
-			      </dd>
-
-			      <dt>2021 - 2021 <b>Post-doctoral fellow</b></dt>
-			      <dd>Temporary Research Fellowship for Research Activities UOR DAER “Development of simplified models for the aerodynamics of wings at high angle of attack”<br>
-			      <a href="https://aero.polimi.it">DAER</a>, Department of Aerospace Science and Technology, Politecnico di Milano, Italy
-			        <hr>
-			      </dd>
-
-			      <dt>2017 - 2020 <b>Marie Sklodowska-Curie Early Stage Researcher</b></dt>
-			      <dd>Fellowship within the <a href="http://utopiae.eu">UTOPIAE</a> H2020-MSCA-ITN-2016, "Inference and Design of Experiments in Large Scale Flow Problems" (ESR3)<br> 
-			        INRIA/Centre de Mathématiquées Appliqueé, École Polytechnique, IPP, France<br>
-			        <hr>
-			      </dd>
-
-			      <dt>2015 - 2017 <b>Research fellow</b></dt>
-			      <dd>Temporary Research Fellowship for Research Activities UOR DAER “Metodi numerici per la simulazione di correnti di fluidi comprimibili non-ideali”<br>
-			      <a href="https://crealab.polimi.it">CREALab</a>, Department of Aerospace Science and Technology, Politecnico di Milano, Italy
-			        <hr>
-			      </dd>
-
-			      <dt>2014 - 2015 <b>Research fellow</b></dt>
-			      <dd>Temporary Research Fellowship for Research Activities UOR DAER “Simulazione numerica di correnti di gas densi con codici fluidodinamici per griglie chimera”<br>
-			      <a href="https://crealab.polimi.it">CREALab</a>, Department of Aerospace Science and Technology, Politecnico di Milano, Italy
-			      </dd>
-
-			    </dl>
-
-            </blockquote>
-
-            <h2 style="text-align:justify; font-size:20px">Supervising activity</h2>
-			<blockquote style="text-align:justify; font-size:14px">
-
-			    <dl>
-			      <dt><b>Ph. D. students</b></dt>
-			      <dd>2024 - Supervisor <a href="https://www.aero.polimi.it/it/personale/alberto.perlini">A. Perlini</a> “Hypersonic vehicle enhancement via robust multi-fidelity optimization ”, <br>
-			      Department of Aerospace Science and Technology, Politecnico di Milano, Italy
-			        <hr>
-			      </dd>
-			      <dd>2023 - Co-supervisor <a href="https://traces-project.eu/research-projects/dr9/">O. Kahol</a> ESR9 TRACES JD-DN “Robust assessment of the model error for ice accretion models through Bayesian-based methods and experimental data”, <br>
-			      Joint Doctorate: Department of Aerospace Science and Technology, Politecnico di Milano, Italy and INRIA/Centre de Mathématiquées Appliqueé, École Polytechnique, France
-			        <hr>
-			      </dd>
-
-
-			      <dt><b>M. Sc. students at Department of Aerospace Science and Technology, Politecnico di Milano, Italy</b></dt>
-			      		<dd>2026 - Supervisor <a href="">Physical Modelling and Data Assimilation for Surface Pressure Prediction in Atmospheric Reentry</a>, A. Barbiera<br>
-			      		<dd>2026 - Supervisor <a href="">Aerodynamic Performance Assessment of a Reusable Upper-stage Rocket During Hypersonic Reentry</a>, A.L.W.A. Moursy<br>
-			      		<dd>2026 - Supervisor <a href="">Parametric Study of Double-Wedge Geometry in Hypersonic Flow</a>, K.S. Tanjore<br>
-			      		<dd>2026 - Supervisor <a href="https://hdl.handle.net/10589/260910">Numerical characterisation of a Ludwieg tube operating range and uncertainty propagation study through a System of Gaussian Processes</a>, A. Sacco<br>
-			      		<dd>2026 - Supervisor <a href="">Development of a Novel Compressible Algebraic Wall Model and Wall-Modelled LES of Transonic Flows in Hammerhead Rocket Configurations</a>, V. Iozzoli<br>
-			      		<br>
-			      		<dd>2025 - Supervisor <a href=https://hdl.handle.net/10589/247612">Moment methods for rarefied gas flows: evaluation of closure models and development of an improved second-order reconstruction</a>, D. Biasone<br>
-			      		<dd>2025 - Supervisor <a href="https://hdl.handle.net/10589/243600">A Multi-Fidelity Bayesian Optimization Framework For Hypersonic Vehicle Design</a>, M.G. Bertolini<br>
-			      		<dd>2025 - Supervisor <a href="https://hdl.handle.net/10589/240707">Numerical investigation of alternative cooling techniques for hypersonic flows</a>, G.G. Colombo<br>
-			      		<dd>2025 - Supervisor <a href="https://hdl.handle.net/10589/240614">Assessment of Deep-Learning Augmented Models of Transport Properties in Rarefied Flows</a>, P. Lo Iacono<br>
-			      		<dd>2025 - Supervisor <a href="https://hdl.handle.net/10589/240155">Uncertainty Quantification in Thermal Analysis of Ablative Materials for Atmospheric Entry: Exploring New Approaches</a>, L. Granili<br>
-			      		<dd>2025 - Supervisor <a href="https://hdl.handle.net/10589/236013">A Comparative Multi-fidelity Aerodynamic Analysis of Open and Shrouded Rotors</a>, G. Ruggeri<br>
-						<dd>2025 - Supervisor <a href="https://hdl.handle.net/10589/233915">URANS Credibility Assessment for Dynamic Stall Prediction</a>, F. Vegetti<br>
-						<br>
-						<dd>2024 - Supervisor <a href="https://hdl.handle.net/10589/230557">Towards Calibration of Kinetic Models for Nonequilibrium Flows Using the PlasmatronX Facility</a>, F. Cutolo<br>
-						<dd>2024 - Supervisor <a href="https://hdl.handle.net/10589/231299">Assessment of RANS Turbulence Closures for a High Supersonic Flow Over a Compression Ramp</a>, D. Di Marzio<br>
-						<dd>2024 - Supervisor <a href="https://hdl.handle.net/10589/227400">Multi Level Monte Carlo Uncertainty Analysis of Nonequilibrium Shock Interaction in 11-species Air Flows</a>, N. Sarman<br>
-						<dd>2024 - Supervisor <a href="https://hdl.handle.net/10589/222697">Development of a radio communication blackout model for re-entering vehicles: application to the ESA reusable spaceplanes</a>, N. Trippella<br>
-						<dd>2024 - Supervisor <a href="https://hdl.handle.net/10589/222815">Multidisciplinary Optimization of Spacecraft Heat Shield for Atmospheric Entry: Coupling Nonequilibrium Fluid Dynamics and Material Response</a>, A. Aponte<br>
-						<dd>2024 - Supervisor <a href="https://hdl.handle.net/10589/218642">A preliminary study of Neural Operator-based surrogates for heat transfer assessment in hypersonic conditions</a>, M. Migliavacca<br>
-						<dd>2024 - Supervisor <a href="https://hdl.handle.net/10589/218320">Accelerazione GPU del solutore fluidodinamico computazionale SU2-NICFD: analisi preliminare di possibili strategie di implementazione</a>, M. Salvatori<br>
-						<br>
-			      		<dd>2023 - Supervisor <a href="https://hdl.handle.net/10589/214209">A Hybrid Bayesian-Adjoint Framework for Aerodynamic Shape Optimization</a>, A. Perlini<br>
-			      		<dd>2023 - Supervisor <a href="https://hdl.handle.net/10589/215309">Adjoint-based sensitivity analysis for chemical non-equilibrium kinetics: application to O2 + O system</a>, C. Capecchi<br>
-						<dd>2023 - Supervisor <a >Adjoint-based optimization of an air intake with RANS turbulence closure credibility constraint</a>, G. Girardello<br>
-						<dd>2023 - Supervisor <a href="https://hdl.handle.net/10589/209157">A Bayesian framework for the shape optimization of atmospheric reentry vehicles</a>, A. Meo<br>
-						<dd>2023 - Supervisor <a href="https://arc.aiaa.org/doi/10.2514/6.2024-0654">Enhanced physics-based Deep Learning Closure for improving rarefied non-equilibrium flows predictions</a>, E. Monti<br>
-						<dd>2023 - Co-supervisor <a href="https://hdl.handle.net/10589/215267">Analysis on the conservation of SU2 sliding mesh algorithms dealing with non-rectilinear interfaces.</a>, D. Mazzucchetti,<br>
-						<br>
-						<dd>2022 - Supervisor <a >Improving the accuracy of a low-fidelity aerodynamic model via Bayesian calibration</a>, T. Davoli<br>
-						<dd>2022 - Co-supervisor <a href="http://hdl.handle.net/10589/190446">Low-order models for the fast aerodynamic analysis of unconventional aircraft tail configuration: assessment and improvement</a>, F. Gajo<br>
-						<dd>2022 - Co-supervisor <a href="http://hdl.handle.net/10589/187445">Numerical investigation of hypersonic flows in thermochemical nonequilibrium with uncertainty quantification</a>, G. Rossi<br>
-						<br>
-						<dd>2021 - Co-supervisor <a href="http://hdl.handle.net/10589/181537">A Bayesian approach for uncertainty characterization in in-flight snow accumulation problems</a>, V. Aisya<br>
-						<dd>2021 - Co-supervisor <a href="http://hdl.handle.net/10589/174883">A new Statistical Snow Cloud Model for Aeronautical Applications</a>, A. Raimondi<br>
-						<br>
-						<dd>2017 - Co-supervisor <a href="http://hdl.handle.net/10589/135179">Un Modello Semplificato per l’Accrescimento di Ghiaccio su Profili Alari Oscillanti</a>, D. Sangaletti<br>
-						<br>
-						<dd>2016 - Co-supervisor <a href="http://hdl.handle.net/10589/128021">Dynamics of Line-Cavity Systems for Ideal and Non-Ideal Compressible-Fluid Flows</a>, P. Molesini<br>
-						<br>
-						<dd>2015 - Co-supervisor <a href="http://hdl.handle.net/10589/116703">Generazione di Immagini Schlieren da Simulazioni Fluidodinamiche su Architettura GPU</a>, L. Virtuani<br>
-						<dd>2015 - Co-supervisor <a href="http://hdl.handle.net/10589/109121">A Model for In-Flight Ice Accretion Based on the Exact Solution of the Unsteady Stefan Problem</a>, G. Parma<br>
-						<br>
-						<dd>2013 - Co-supervisor <a href="http://hdl.handle.net/10589/91127">Effetti di Galleria nelle Misure di formazione di Ghiaccio su Velivoli</a>, M.Zocca<br>
-			        <hr>
-			      </dd>
-
-
-			    </dl>
-
-            </blockquote>
-        </div>
+    {% assign labels = "Non-Ideal Compressible Fluid Dynamics,In-flight icing,Atmospheric entry" | split: "," %}
+    <div class="card-grid">
+      {% for label in labels %}
+      <article class="card reveal">
+        <h3>{{ label }}</h3>
+        <p>{{ site.data.interests[forloop.index] }}</p>
+      </article>
+      {% endfor %}
     </div>
+    <p style="margin-top:2.5rem"><a class="btn btn-hot" href="{{ '/html/research.html' | relative_url }}">See research!</a></p>
+  </div>
+</section>
 
-    <hr>
-
-</div>
-
-
-
-
-
-
-
-
+<!-- Short scientific CV (text lives in _data/cv.yml) -->
+<section class="section alt" id="cv">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Short scientific CV</span>
+      <h2>Education, positions and supervision</h2>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-edu" aria-controls="p-edu" aria-selected="true">Education</button>
+      <button class="tab" role="tab" id="tab-pos" aria-controls="p-pos" aria-selected="false">Current and previous positions</button>
+      <button class="tab" role="tab" id="tab-fel" aria-controls="p-fel" aria-selected="false">Awarded fellowships</button>
+      <button class="tab" role="tab" id="tab-sup" aria-controls="p-sup" aria-selected="false">Supervising activity</button>
+    </div>
+    <div class="tab-panel" id="p-edu" role="tabpanel" aria-labelledby="tab-edu">{% include timeline.html items=site.data.cv.education %}</div>
+    <div class="tab-panel" id="p-pos" role="tabpanel" aria-labelledby="tab-pos">{% include timeline.html items=site.data.cv.positions %}</div>
+    <div class="tab-panel" id="p-fel" role="tabpanel" aria-labelledby="tab-fel">{% include timeline.html items=site.data.cv.fellowships %}</div>
+    <div class="tab-panel students" id="p-sup" role="tabpanel" aria-labelledby="tab-sup">
+      <h3>Ph. D. students</h3>
+      <ul class="thesis-list">
+        {% for e in site.data.cv.phd %}<li>{{ e }}</li>{% endfor %}
+      </ul>
+      <h3>M. Sc. students at Department of Aerospace Science and Technology, Politecnico di Milano, Italy</h3>
+      {% assign years = site.data.cv.msc | group_by: "year" | sort: "name" | reverse %}
+      {% for g in years %}
+      <details class="year-group"{% if forloop.first %} open{% endif %}>
+        <summary>{{ g.name }} <span class="count">{{ g.items.size }} theses</span></summary>
+        <ul class="thesis-list">
+          {% for t in g.items %}
+          <li><span class="role">{{ t.role }}</span>
+            {% if t.url != "" %}<a href="{{ t.url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}
+            <span class="who">{{ t.student }}</span></li>
+          {% endfor %}
+        </ul>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>

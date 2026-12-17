@@ -1,0 +1,10 @@
+{%- comment -%} Renders a list of {heading, detail} entries as a timeline. Usage: {% include timeline.html items=site.data.cv.positions %} {%- endcomment -%}
+<ol class="timeline">
+  {%- for e in include.items %}
+  {%- assign parts = e.heading | split: " <b>" %}
+  <li>
+    <h3>{% if parts.size > 1 %}<span class="year">{{ parts[0] }}</span>{{ parts[1] | replace: "</b>", "" }}{% else %}{{ e.heading }}{% endif %}</h3>
+    <p>{{ e.detail }}</p>
+  </li>
+  {%- endfor %}
+</ol>
